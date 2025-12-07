@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Bite - Najim & Hisham</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Burger<span>Bite.</span></div>
+        <div class="menu-links">
+            <a href="#menu">Menu</a>
+            <a href="#founders">Founders</a>
+        </div>
+        <div class="cart-box" onclick="orderViaWhatsApp()">
+            <i class="fas fa-shopping-bag"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-text">
+            <h1>It’s not just a Burger,<br>It’s an <span class="highlight">Emotion!</span> 😋</h1>
+            <p>Made with love by Najim & Hisham.</p>
+            <a href="#menu" class="btn-order">Order Now</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" class="floating-burger" alt="Big Burger">
+        </div>
+    </header>
+
+    <section id="menu" class="menu-section">
+        <h2 class="title">Our Popular <span>Burgers</span></h2>
+        
+        <div class="grid-container">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=400" alt="Cheese Burger">
+                <h3>Classic Cheese</h3>
+                <p>Juicy & Cheesy</p>
+                <div class="price-row">
+                    <span class="price">₹149</span>
+                    <button class="add-btn" onclick="addToCart()">Add +</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=400" alt="Chicken Burger">
+                <h3>Spicy Chicken</h3>
+                <p>Hot & Crunchy</p>
+                <div class="price-row">
+                    <span class="price">₹199</span>
+                    <button class="add-btn" onclick="addToCart()">Add +</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1594212699903-ec878df84028?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="Monster Burger">
+                <h3>Monster Beef</h3>
+                <p>Double Patty Power</p>
+                <div class="price-row">
+                    <span class="price">₹299</span>
+                    <button class="add-btn" onclick="addToCart()">Add +</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="founders" class="founders-section">
+        <h2 class="title">Meet the <span>Chefs</span></h2>
+        <div class="founders-row">
+            
+            <div class="founder-card">
+                <div class="circle-img">
+                    <img src="https://cdn-icons-png.flaticon.com/512/4825/4825038.png" alt="Najim">
+                </div>
+                <h3>Najim</h3>
+                <p>Co-Founder & Taste Master</p>
+            </div>
+
+            <div class="founder-card">
+                <div class="circle-img">
+                    <img src="https://cdn-icons-png.flaticon.com/512/6997/6997662.png" alt="Hisham">
+                </div>
+                <h3>Hisham</h3>
+                <p>Co-Founder & Operations</p>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

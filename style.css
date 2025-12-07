@@ -1,0 +1,185 @@
+/* ഗൂഗിൾ ഫോണ്ട് & റീസെറ്റ് */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff8f8; /* ലൈറ്റ് പിങ്ക് */
+    color: #333;
+}
+
+/* നാവിഗേഷൻ ബാർ */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo { font-size: 28px; font-weight: 800; }
+.logo span { color: #ff4757; }
+
+.menu-links a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.menu-links a:hover { color: #ff4757; }
+
+.cart-box {
+    position: relative;
+    cursor: pointer;
+    font-size: 24px;
+    color: #333;
+}
+#cart-count {
+    background: #ff4757;
+    color: white;
+    font-size: 12px;
+    padding: 4px 7px;
+    border-radius: 50%;
+    position: absolute;
+    top: -5px;
+    right: -8px;
+}
+
+/* ഹീറോ സെക്ഷൻ (ആനിമേഷൻ) */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+    min-height: 80vh; /* ഫുൾ സ്ക്രീൻ ലുക്ക് */
+}
+
+.hero-text h1 {
+    font-size: 50px;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+.highlight { color: #ff4757; }
+
+.hero-text p {
+    font-size: 18px;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.btn-order {
+    display: inline-block;
+    background: #ff4757;
+    color: white;
+    padding: 15px 35px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    box-shadow: 0 10px 20px rgba(255, 71, 87, 0.3);
+    transition: 0.3s;
+}
+.btn-order:hover { transform: translateY(-5px); }
+
+/* ബർഗർ ആനിമേഷൻ */
+.floating-burger {
+    width: 450px;
+    filter: drop-shadow(0 20px 30px rgba(0,0,0,0.2));
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+}
+
+/* മെനു സെക്ഷൻ */
+.menu-section { padding: 60px 20px; text-align: center; }
+.title { font-size: 36px; margin-bottom: 50px; }
+.title span { color: #ff4757; border-bottom: 3px solid #f1c40f; }
+
+.grid-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    width: 280px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+    text-align: left;
+}
+.card:hover { transform: translateY(-10px); }
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.card h3 { margin: 10px 0 5px; color: #2d3436; }
+.card p { color: #636e72; font-size: 14px; margin-bottom: 15px; }
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price { font-size: 22px; font-weight: bold; color: #ff4757; }
+
+.add-btn {
+    background: #2d3436;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.add-btn:hover { background: #ff4757; }
+
+/* Founders Section */
+.founders-section {
+    background: white;
+    padding: 60px 20px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.founders-row { display: flex; justify-content: center; gap: 60px; flex-wrap: wrap; }
+
+.founder-card { text-align: center; }
+
+.circle-img img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 4px solid #ff4757;
+    padding: 5px;
+    object-fit: cover;
+}
+
+.founder-card h3 { margin-top: 15px; margin-bottom: 5px; }
+.founder-card p { color: #777; font-size: 14px; }
+
+/* മൊബൈൽ ഡിസൈൻ */
+@media (max-width: 768px) {
+    .navbar { padding: 20px; }
+    .menu-links { display: none; }
+    .hero { flex-direction: column-reverse; text-align: center; height: auto; padding-top: 30px;}
+    .floating-burger { width: 300px; margin-bottom: 30px; }
+    .hero-text h1 { font-size: 32px; }
+}
